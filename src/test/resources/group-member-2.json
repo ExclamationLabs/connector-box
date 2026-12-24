@@ -23,7 +23,7 @@
       "id": "22222222",
       "type": "group_membership",
       "user": {
-        "id": "12345678",
+        "id": "87654321",
         "type": "user",
         "name": "Foo Bar",
         "login": "foo@example.com"

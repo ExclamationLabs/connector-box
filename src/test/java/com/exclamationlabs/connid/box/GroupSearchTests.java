@@ -132,7 +132,8 @@ class GroupSearchTests extends AbstractTests {
 
         List<Object> adminMember = result.getAttributeByName(GroupsHandler.ATTR_ADMIN_MEMBER).getValue();
         assertEquals(1, adminMember.size());
-        assertEquals("12345678", adminMember.get(0).toString());
+        // The user id of the admin membership (not the id of the group "12345678")
+        assertEquals("87654321", adminMember.get(0).toString());
     }
 
     @Test
