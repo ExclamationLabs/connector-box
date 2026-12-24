@@ -19,7 +19,7 @@ jobs:
           java-version: 11
 
       - name: Cache Maven packages
-        uses: actions/cache@v1
+        uses: actions/cache@v6
         with:
           path: ~/.m2/repository
           key: ${{ runner.os }}-maven-${{ hashFiles('**/pom.xml') }}
