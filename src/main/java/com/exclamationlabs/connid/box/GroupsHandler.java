@@ -474,7 +474,7 @@ public class GroupsHandler extends AbstractHandler {
                     if (membershipInfo.getGroupRole().equals(BoxGroupMembership.GroupRole.MEMBER) && attributesToGet.contains(ATTR_MEMBER)) {
                         member.add(membershipInfo.getUser().getID());
                     } else if (membershipInfo.getGroupRole().equals(BoxGroupMembership.GroupRole.ADMIN) && attributesToGet.contains(ATTR_ADMIN_MEMBER)) {
-                        admin.add(membershipInfo.getGroup().getID());
+                        admin.add(membershipInfo.getUser().getID());
                     }
                 }
                 if (attributesToGet.contains(ATTR_MEMBER)) {
